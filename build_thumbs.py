@@ -81,7 +81,8 @@ def thumb_3():
     stroke_text(d, (180, 470), "the front desk won't tell you", f3, (255,255,255), (0,0,0), 4)
     img.save(os.path.join(OUT, "thumbnail_v3.png"))
 
-thumb_1(); thumb_2(); thumb_3()
-# pick v1 as canonical thumbnail.png
-import shutil; shutil.copyfile(os.path.join(OUT, "thumbnail_v1.png"), os.path.join(OUT, "thumbnail.png"))
-print("3 thumbnails generated")
+if __name__ == "__main__":
+    import shutil
+    thumb_1(); thumb_2(); thumb_3()
+    shutil.copyfile(os.path.join(OUT, "thumbnail_v1.png"), os.path.join(OUT, "thumbnail.png"))
+    print("3 thumbnails generated")
