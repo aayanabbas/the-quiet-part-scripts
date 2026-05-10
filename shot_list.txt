@@ -1,0 +1,62 @@
+SHOT LIST — "Things Hotel Staff Won't Tell You"
+Format: SHOT_NN | TIMESTAMP | TYPE | SCRIPT_LINE | VISUAL_DESCRIPTION
+
+SHOT_01 | 0:00–0:08 | VIDEO | "The next time you check into a hotel, the person handing you those keycards knows ten things they will never tell you." | Cinematic slow push-in on a hotel front desk at night. A receptionist's hands slide two keycards across a marble counter toward the camera. Warm lobby lighting, soft bokeh of chandeliers in background. Shallow depth of field, 16:9.
+
+SHOT_02 | 0:08–0:15 | VIDEO | "Some could save you money. One could save your life. And one of them is happening in your room right now, whether you booked it or not." | Empty hotel hallway, dim wall sconces casting pools of light, a vacuum cleaner abandoned mid-corridor. Slow dolly forward, slightly unsettling vibe. Cinematic, 16:9.
+
+SHOT_03 | 0:15–0:22 | VIDEO | "I spent the last week pulling together what concierges, housekeepers, and front desk managers actually say when the cameras are off." | Over-the-shoulder shot of hotel staff in uniform whispering near a back-of-house door, faces obscured. Slow handheld, naturalistic light, 16:9.
+
+SHOT_04 | 0:22–0:35 | IMAGE | "Stick around and you will learn how to get a free upgrade almost every time, the one item in your room that is never cleaned, and the trick that gets you out of cancellation fees with one phone call." | Clean title card with bold sans-serif text reading "3 INSIDER SECRETS" centered, three numbered icons below: a key (upgrade), a remote control (dirty truth), a phone (refund). Dark navy background, white text, gold accents. 1920x1080.
+
+SHOT_05 | 0:35–0:43 | IMAGE | "Let us start with the upgrade trick the front desk wishes you did not know." | Bold red text "TRICK #1: THE FREE UPGRADE" on a dark hotel-room background, slightly blurred suite visible behind. Dramatic typography. 1920x1080.
+
+SHOT_06 | 0:43–0:51 | VIDEO | "Hotels overbook. They almost always have empty suites at nine PM on a Tuesday." | Wide shot of an empty luxurious hotel suite at night, floor-to-ceiling windows showing a city skyline, untouched bedding, lamps glowing. Slow cinematic push-in. 16:9.
+
+SHOT_07 | 0:51–0:59 | VIDEO | "Staff is told to give those rooms to loyalty members first, but they have full discretion." | Close-up of a clerk's hands tapping at a hotel reservation screen, monitor glow on their face, blurred. Subtle motion. 16:9.
+
+SHOT_08 | 0:59–1:07 | VIDEO | "The phrase that works is, I know you are probably full, but is there anything you can do to make this stay special. It is our anniversary." | A friendly couple at a hotel front desk, smiling warmly at a clerk. The clerk smiles back, surprised. Natural lobby lighting. 16:9.
+
+SHOT_09 | 1:07–1:15 | IMAGE | "This works roughly four out of ten times. Especially after eight PM." | Infographic style: a clock showing 9:00 PM with a stylized bar chart "40% SUCCESS RATE" beside it. Minimal flat design, dark background, gold and white text. 1920x1080.
+
+SHOT_10 | 1:15–1:23 | IMAGE | "Now, the dirty truth about your room." | Bold text "TRICK #2: DIRTY SECRETS" on a moody bathroom counter background, bottle silhouettes blurred. 1920x1080.
+
+SHOT_11 | 1:23–1:31 | VIDEO | "Housekeeping does not clean the remote control. They do not clean the light switches." | Macro shot of a hand picking up a TV remote on a hotel nightstand, dust visible in a sunbeam. Cinematic close-up, shallow focus. 16:9.
+
+SHOT_12 | 1:31–1:39 | VIDEO | "They do not clean the bedspread. That decorative throw at the foot of the bed gets washed maybe once every three months." | Slow pan across a perfectly-made hotel bed with a folded decorative throw at the foot. Soft morning light. 16:9.
+
+SHOT_13 | 1:39–1:47 | IMAGE | "Studies have swabbed hotel remotes and found more bacteria than the toilet seat." | Split-screen infographic: left side a TV remote labeled "320,000 CFU"; right side a toilet seat labeled "180 CFU". Bold red and white text, clinical lab feel. 1920x1080.
+
+SHOT_14 | 1:47–1:55 | VIDEO | "Bring sanitizing wipes. Pull the bedspread off and toss it in the closet." | First-person POV: hands wiping down a hotel TV remote with a sanitizing wipe on a nightstand. Bright bathroom light spilling in. 16:9.
+
+SHOT_15 | 1:55–2:03 | IMAGE | "Here is the one that could actually save your life." | Bold dramatic text "TRICK #3: THE LIFE-SAVING FLOOR" over a moody high-rise hotel exterior at dusk. Red accent. 1920x1080.
+
+SHOT_16 | 2:03–2:11 | VIDEO | "Always request a room between the third and sixth floor." | Exterior shot of a tall hotel building at twilight, camera tilting up the facade past lit windows. Cinematic, 16:9.
+
+SHOT_17 | 2:11–2:19 | IMAGE | "Fire department ladders typically reach the seventh floor maximum. Below the third, you are a target for break ins." | Diagram of a hotel building cross-section with floors numbered 1-10. Floors 3 through 6 highlighted in green ("SAFE ZONE"). A ladder icon reaching floor 7. Clean infographic. 1920x1080.
+
+SHOT_18 | 2:19–2:27 | VIDEO | "When you walk into your room, count the doors between yours and the nearest exit." | A traveler walking down a long hotel corridor with a rolling suitcase, looking around at door numbers. Soft hallway lighting. 16:9.
+
+SHOT_19 | 2:27–2:35 | VIDEO | "If the hallway fills with smoke, you are crawling, and you cannot see the signs." | Hotel corridor slowly filling with light haze, emergency exit sign barely visible at the far end. Tense atmosphere. 16:9.
+
+SHOT_20 | 2:35–2:43 | IMAGE | "The cancellation fee loophole." | Bold text "TRICK #4: THE LOOPHOLE" with a stylized image of a torn paper invoice in the background. 1920x1080.
+
+SHOT_21 | 2:43–2:51 | VIDEO | "Booked a non refundable room and your plans changed. Do not cancel." | Close-up of a stressed person looking at a laptop screen showing a booking confirmation, fingers hovering over a "Cancel Reservation" button. 16:9.
+
+SHOT_22 | 2:51–2:59 | VIDEO | "Call the hotel directly, not the booking site, and ask to move your reservation to a date six months out." | Person on a phone at a kitchen counter, calmer now, jotting a date on a sticky note. Warm afternoon light. 16:9.
+
+SHOT_23 | 2:59–3:07 | IMAGE | "Most hotels will do this without charging a fee." | Calendar graphic showing a date being moved with an arrow forward six months. Bold text "$0 FEE" stamped across. 1920x1080.
+
+SHOT_24 | 3:07–3:15 | IMAGE | "I have watched people save four hundred dollars with one ten minute phone call." | Bold typography "$400 SAVED" with a stopwatch icon showing 10:00. Minimal background. 1920x1080.
+
+SHOT_25 | 3:15–3:23 | IMAGE | "And the last one is the most important, because it affects every single person watching." | Bold text "TRICK #5: THE SECURITY RISK" with a faint silhouette of a figure outside a hotel door in the background. Red and black palette. 1920x1080.
+
+SHOT_26 | 3:23–3:31 | VIDEO | "Your room number, said out loud at the front desk, is a security risk." | Front desk scene: a clerk speaking loudly while a guest checks in, another stranger standing nearby clearly listening. Subtle tension. 16:9.
+
+SHOT_27 | 3:31–3:39 | VIDEO | "Good hotels write it on the keycard sleeve and slide it across silently." | Close-up of a hand discreetly writing a room number on a keycard sleeve and sliding it across the desk. Cinematic macro shot. 16:9.
+
+SHOT_28 | 3:39–3:47 | VIDEO | "Someone hears four twelve, waits until you leave, and walks up to your door like they belong there." | Hotel hallway: a suspicious figure in a cap pausing in front of a door numbered 412, glancing both ways. Dim lighting, suspenseful. 16:9.
+
+SHOT_29 | 3:47–3:55 | IMAGE | "Quietly request the change. Any decent hotel will move you without question." | Clean infographic with a checkmark and bold text "ASK QUIETLY. ALWAYS." Soft hotel background. 1920x1080.
+
+SHOT_30 | 3:55–4:00 | IMAGE | "I will see you there." | End card: bold text "WATCH NEXT: HIDDEN HOTEL FEES" with a subscribe-button-style call-to-action icon. Dark background, gold accents. 1920x1080.
